@@ -31,3 +31,4 @@
 # Dashboard Preview 
 The IBM HR Analytics Dashboard provides an interactive visual representation 
 of employee data and attrition analysis:
+Screenshot(https://github.com/anupampatel369/IBM-HR-Analytics-Dashboard/blob/main/Dashboard-Screenshot.png)
